@@ -73,6 +73,7 @@ Now we define a model output function $f(z,\theta)$, which maps an interest poin
 + **[Diff-ReTrac]** Data Attribution for Diffusion Models: Timestep-induced Bias in Influence Estimation *(Xie T, Li H, Bai A, et al., TMLR 2024)* [[paper](https://arxiv.org/abs/2401.09031)] [[code](https://github.com/txie1/diffusion-ReTrac)]
 + **[DAS]** Diffusion Attribution Score: Evaluating Training Data Influence in Diffusion Model *(Lin J, Tao L, Dong M, et al., ICLR 2025)* [[paper](https://arxiv.org/abs/2410.18639)] [[code](https://anonymous.4open.science/r/Diffusion-Attribution-Score-411F/README.md)]
 + **[EK-FAC Influence]** Influence Functions for Scalable Data Attribution in Diffusion Models *(Mlodozeniec B, Eschenhagen R, Bae J, et al., ICLR 2025)* [[paper](https://arxiv.org/abs/2410.13850)] 
++ **[DMin]** DMin: Scalable Training Data Influence Estimation for Diffusion Models *(Lin H, Lao Y, Zhao W, CVPR 2026 Findings)* [[paper](https://arxiv.org/abs/2412.08637)] [[code](https://github.com/huawei-lin/DMin)]
 
 
 
